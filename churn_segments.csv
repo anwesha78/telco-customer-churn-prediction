@@ -1,0 +1,10 @@
+Contract,InternetService,Customers,Churn_Rate
+Month-to-month,DSL,1223,0.322
+Month-to-month,Fiber optic,2128,0.546
+Month-to-month,No,524,0.189
+One year,DSL,570,0.093
+One year,Fiber optic,539,0.193
+One year,No,364,0.025
+Two year,DSL,628,0.019
+Two year,Fiber optic,429,0.072
+Two year,No,638,0.008
