@@ -71,4 +71,4 @@ Source: IBM Telco Customer Churn (sample dataset), 7,043 customers, 21 original 
 
 ## Author
 
-Anwesha Sahoo — [LinkedIn/GitHub link]
+Anwesha Sahoo 
